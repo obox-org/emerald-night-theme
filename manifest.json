@@ -7,7 +7,7 @@
   },
   "author": "community",
   "publisher": "community",
-  "version": "1.1.0",
+  "version": "1.0.0",
   "description": {
     "zh-CN": "开发目录为 extensions/emerald-night-theme、安装后位于 ~/obox/extensions/emerald-night-theme.community 的用户主题扩展。",
     "en-US": "User theme extension developed in extensions/emerald-night-theme and installed into ~/obox/extensions/emerald-night-theme.community.",
